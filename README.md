@@ -4,7 +4,7 @@
 
 [CV in Russian] · [Telegram] · [Email] · [Русский]
 
-I build **multi-agent systems** for auditors. I pretrained and deployed the model behind our assistant and designed how agents divide the work, choose tools and verify results. I also deployed a multimodal agent that other teams use to analyze images and text.
+I build **multi-agent systems**. I pretrained and deployed the model behind our assistant and designed how agents divide the work, choose tools and verify results. I also deployed a multimodal agent that other teams use to analyze images and text.
 
 In my own research, I’m pretraining an **agent dynamics model** to predict what an agent will do next and how that action will change its state.
 
