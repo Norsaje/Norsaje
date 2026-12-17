@@ -1,6 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ru-dark.svg">
-  <img src="./assets/ru-light.svg" width="100%" alt="Кирилл Зинченко · Инженер машинного обучения">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ru-light.svg">
+  <img src="./assets/ru-dark.svg" width="100%" alt="Кирилл Зинченко · Инженер машинного обучения">
 </picture>
 
 [Резюме][Резюме] &emsp; [Telegram][Telegram] &emsp; [Почта][Почта] &emsp; [English][English]

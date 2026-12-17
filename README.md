@@ -1,6 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/en-dark.svg">
-  <img src="./assets/en-light.svg" width="100%" alt="Kirill Zinchenko · Machine Learning Engineer">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/en-light.svg">
+  <img src="./assets/en-dark.svg" width="100%" alt="Kirill Zinchenko · Machine Learning Engineer">
 </picture>
 
 [CV in Russian] &emsp; [Telegram] &emsp; [Email] &emsp; [Русский]
