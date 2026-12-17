@@ -1,38 +1,40 @@
-![Kirill Zinchenko · Machine Learning Engineer](./assets/en-dark.svg#gh-dark-mode-only)![Kirill Zinchenko · Machine Learning Engineer](./assets/en-light.svg#gh-light-mode-only)
+# Kirill *Zinchenko*
 
-[CV in Russian][CV in Russian] &emsp; [Telegram][Telegram] &emsp; [Email][Email] &emsp; [Русский][Русский]
+**Machine Learning Engineer at Sber**
 
-I build **multi-agent systems at Sber**. I pretrained and deployed a model for our audit assistant and designed how agents divide the work, choose tools and verify results. I also deployed a multimodal agent that other teams use to analyze images and text.
+[CV in Russian] · [Telegram] · [Email] · [Русский]
+
+I build **multi-agent systems** for auditors. I pretrained and deployed the model behind our assistant and designed how agents divide the work, choose tools and verify results. I also deployed a multimodal agent that other teams use to analyze images and text.
 
 In my own research, I’m pretraining an **agent dynamics model** to predict what an agent will do next and how that action will change its state.
 
-##  Selected projects
+## Selected projects
 
-**[Celerity][Celerity]** &ensp; <samp>C++ · ONNX Runtime · CLIP</samp>
-One query searches images, video frames and speech transcripts. I built an [IVF‑PQ index][IVF‑PQ index] that selects up to 200 candidates for a top‑10 query, then reranks them using the original vectors.
+**[Celerity]** *C++ · ONNX Runtime · CLIP*\
+One query searches images, video frames and speech transcripts. I built an [IVF‑PQ index] that selects up to 200 candidates for a top‑10 query, then reranks them using the original vectors.
 
-**[HR Docs][HR Docs]** &ensp; <samp>Qwen · FastAPI · PostgreSQL</samp>
-Applicants upload documents from their phones. Qwen extracts the fields, and the reviewer sees them alongside the scan. A field is [verified][verified] only when a checksum or the PDF’s text layer confirms the value.
+**[HR Docs]** *Qwen · FastAPI · PostgreSQL*\
+Applicants upload documents from their phones. Qwen extracts the fields, and the reviewer sees them alongside the scan. A field is [verified] only when a checksum or the PDF’s text layer confirms the value.
 
-**[Secure Chatbot][Secure Chatbot]** &ensp; <samp>FAISS · YandexGPT</samp>
-A knowledge base assistant with moderation before and after generation. A single [trace ID][trace ID] shows which checks ran, whether retrieval succeeded and where a request was blocked.
+**[Secure Chatbot]** *FAISS · YandexGPT*\
+A knowledge base assistant with moderation before and after generation. A single [trace ID] shows which checks ran, whether retrieval succeeded and where a request was blocked.
 
-##  Recognition
+## Recognition
 
-**SberBusinessVibe 2026** &ensp; Winner
+**SberBusinessVibe 2026** Winner\
 I paired my own OCR system with Qwen to extract data from job applicants’ documents.
 
-**I Am a Professional** &ensp; Programming olympiad winner
+**I Am a Professional** Programming olympiad winner
 
-**Yandex Cup** &ensp; Top 40 in analytics
-**Yandex ML Challenge** &ensp; Top 50
+**Yandex Cup** Top 40 in analytics\
+**Yandex ML Challenge** Top 50
 
-##  Earlier work
+## Earlier work
 
-**Exine** &ensp; <samp>2025</samp>
+**Exine** *2025*\
 I shipped an LLM router that selects a model and provider for each request based on domain, context, cost and service-level requirements.
 
-**Eco Scan** &ensp; <samp>2024–2025</samp>
+**Eco Scan** *2024–2025*\
 I led the ML work on detecting defects in urban infrastructure. I wrote labeling guidelines, trained detection and segmentation models in PyTorch and deployed them for city pilots.
 
 [Celerity]: https://github.com/Norsaje/Celerity
