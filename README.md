@@ -1,6 +1,6 @@
 # Kirill *Zinchenko*
 
-**Machine Learning Engineer at Sber**
+**MLE at Sber**
 
 [CV in Russian] · [Telegram] · [Email] · [Русский]
 
