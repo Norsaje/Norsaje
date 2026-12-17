@@ -1,51 +1,50 @@
-<div align="right">
-  <a href="./README.md">English</a> · Русский
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ru-dark.svg">
+  <img src="./assets/ru-light.svg" width="100%" alt="Кирилл Зинченко · Инженер машинного обучения">
+</picture>
 
-# Кирилл Зинченко
+[Резюме][Резюме] &emsp; [Telegram][Telegram] &emsp; [Почта][Почта] &emsp; [English][English]
 
-**ML Engineer** — LLM-системы, агенты, retrieval. Меня интересует то, что должно работать после того, как демо закончилось.
+В **Сбере** разрабатываю **мультиагентные системы**. Предобучил и внедрил модель для помощника аудиторов. Разработал логику распределения задач между агентами, выбора инструментов и проверки результатов. Запустил мультимодального агента, который помогает другим командам анализировать тексты и изображения.
 
-ML-инженер в Сбере, строю мультиагентные системы для анализа кодовых баз и стандартизации кода. До этого — computer vision (Eco-Scan) и роутинг LLM (Exine). Бэкграунд в спортивном программировании — призёр «Я-профессионал», и до сих пор беру C++, когда на кону миллисекунды.
+Самостоятельно исследую **динамику агентов**. Предобучаю модель, которая прогнозирует действия агента и смену его состояний при выполнении задачи.
 
----
+##  Избранные проекты
 
-### Чем занимаюсь
+**[Celerity][Celerity]** &ensp; <samp>C++ · ONNX Runtime · CLIP</samp>
+Поиск по изображениям, кадрам видео и расшифровкам речи. Написал собственный [индекс IVF‑PQ][индекс IVF‑PQ]. Для топ‑10 он отбирает до 200 кандидатов и пересчитывает расстояния по исходным векторам.
 
-- **Агенты, которые выживают на реальных репозиториях.** Конечные автоматы на LangGraph, оркестрация тулов, пути восстановления — а не happy-path в ноутбуке.
-- **Retrieval, который действительно достаёт нужное.** Гибрид BM25 + dense (BGE-M3) + cross-encoder rerank, слитые через RRF. Косинус по одному эмбеддингу — это начало задачи, а не её конец.
-- **Память для длинных горизонтов.** Иерархия STM/LTM, пейджинг в духе MemGPT, отслеживание causal-violation. (Делал доклад про внутренности Letta / MemGPT.)
-- **Латенси.** Сначала профилирование, потом сокращение строк. C++ на горячем пути, Python — на всём остальном.
+**[HR Docs][HR Docs]** &ensp; <samp>Qwen · FastAPI · PostgreSQL</samp>
+Соискатель загружает документы с телефона. Qwen извлекает данные, а оператор видит их рядом с оригиналом. Для [проверки полей][проверки полей] система использует контрольные суммы или текстовый слой PDF.
 
----
+**[Secure Chatbot][Secure Chatbot]** &ensp; <samp>FAISS · AliceAI</samp>
+Ассистент ищет документы в базе знаний и проверяет запрос пользователя и ответ модели. По одному [trace ID][trace ID] видно, удалось ли получить контекст и на каком этапе сработала модерация.
 
-### Избранное
+##  Соревнования
 
-**[Celerity](https://github.com/Norsaje/Celerity)** · C++
-Компактный мультимодальный поиск без обучения. Сделан маленьким и быстрым, а не обёрткой над фреймворком.
+**СберБизнесВайб 2026** &ensp; Победитель
+Объединил собственную систему OCR и мультимодальную модель Qwen для разбора документов соискателей.
 
-**[CNN](https://github.com/Norsaje/CNN)** · Python
-Перевод языка жестов в реальном времени — CV прямо внутри UI, а не где-то на сервере.
+**«Я — профессионал»** &ensp; Победитель олимпиады по программированию
 
-**[Secure_chatbot](https://github.com/Norsaje/Secure_chatbot)** · Python
-LLM-чат с guardrails — скучная, но обязательная половина продакшена.
+**Yandex Cup** &ensp; Топ‑40 в аналитике
+**Yandex ML Challenge** &ensp; Топ‑50
 
----
+##  Предыдущий опыт
 
-### Стек
+**Exine** &ensp; <samp>2025</samp>
+Внедрил маршрутизатор LLM. Для каждого запроса он выбирает модель и провайдера с учётом предметной области, контекста, стоимости и SLA.
 
-`Python` · `PyTorch` · `LangChain / LangGraph` · `scikit-learn` · `C++` · `FastAPI` · `Docker` · `PostgreSQL · Redis` · `Linux`
+**Eco Scan** &ensp; <samp>2024–2025</samp>
+Отвечал за ML в системе обнаружения дефектов городской инфраструктуры. Составил инструкции по разметке, обучил модели детекции и сегментации на PyTorch и развернул их для пилотных запусков в городах.
 
----
-
-### Сейчас
-
-Reasoning через RL — линия DeepSeek-R1, GRPO и то, что идёт следом. Память агентов за пределами обычного RAG.
-
----
-
-<sub>
-  <a href="https://orvune.tech">orvune.tech</a> ·
-  <a href="https://t.me/MOJEMI">Telegram</a> ·
-  <a href="mailto:kirillzinchenko2006@gmail.com">kirillzinchenko2006@gmail.com</a>
-</sub>
+[Celerity]: https://github.com/Norsaje/Celerity
+[индекс IVF‑PQ]: https://github.com/Norsaje/Celerity/blob/62ed495fa6d997d6721d7d8355bcabe00f98572a/src/ann/IndexIVFPQ.cpp#L50-L94
+[HR Docs]: https://github.com/Norsaje/HR_Docs
+[проверки полей]: https://github.com/Norsaje/HR_Docs/blob/c093d6bd561e824e4f0d0d4d0ce54f7176adbf16/docs/architecture.md#пояснения
+[Secure Chatbot]: https://github.com/Norsaje/Secure_chatbot
+[trace ID]: https://github.com/Norsaje/Secure_chatbot/blob/cc8d91dab56df768c6415af1722a2bf17b66abc0/orchestrator/main.py#L40-L71
+[Резюме]: ./Kirill_Zinchenko_ML_Engineer_RU.pdf
+[Telegram]: https://t.me/MOJEMI
+[Почта]: mailto:norsajeo@gmail.com
+[English]: ./README.md
