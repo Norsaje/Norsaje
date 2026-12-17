@@ -21,20 +21,20 @@ A knowledge base assistant with moderation before and after generation. A single
 
 ## Recognition
 
-**SberBusinessVibe 2026** Winner\
-I paired my own OCR system with Qwen to extract data from job applicants’ documents.
+*Winner* **SberBusinessVibe 2026** I paired my own OCR system with Qwen to extract data from job applicants’ documents.
 
-**I Am a Professional** Programming olympiad winner
+*Winner* **I Am a Professional** Programming olympiad winner
 
-**Yandex Cup** Top 40 in analytics\
+**Yandex Cup** Top 40 in analytics
+
 **Yandex ML Challenge** Top 50
 
 ## Earlier work
 
-**Exine** *2025*\
+**Exine**\
 I shipped an LLM router that selects a model and provider for each request based on domain, context, cost and service-level requirements.
 
-**Eco Scan** *2024–2025*\
+**Eco Scan**\
 I led the ML work on detecting defects in urban infrastructure. I wrote labeling guidelines, trained detection and segmentation models in PyTorch and deployed them for city pilots.
 
 [Celerity]: https://github.com/Norsaje/Celerity
