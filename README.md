@@ -1,4 +1,4 @@
-![Kirill Zinchenko · Machine Learning Engineer](./assets/en-dark.svg#gh-dark-mode-only)
+![Kirill Zinchenko · Machine Learning Engineer](./assets/en-dark.svg#gh-dark-mode-only)![Kirill Zinchenko · Machine Learning Engineer](./assets/en-light.svg#gh-light-mode-only)
 
 [CV in Russian][CV in Russian] &emsp; [Telegram][Telegram] &emsp; [Email][Email] &emsp; [Русский][Русский]
 

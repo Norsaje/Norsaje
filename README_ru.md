@@ -1,4 +1,4 @@
-![Кирилл Зинченко · Инженер машинного обучения](./assets/ru-dark.svg#gh-dark-mode-only)
+![Кирилл Зинченко · Инженер машинного обучения](./assets/ru-dark.svg#gh-dark-mode-only)![Кирилл Зинченко · Инженер машинного обучения](./assets/ru-light.svg#gh-light-mode-only)
 
 [Резюме][Резюме] &emsp; [Telegram][Telegram] &emsp; [Почта][Почта] &emsp; [English][English]
 
